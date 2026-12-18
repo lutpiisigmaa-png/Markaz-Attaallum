@@ -1,0 +1,17 @@
+sql/
+supabase/
+scripts/
+docs/
+.vscode/
+server.js
+Mulai-Markaz.bat
+*.md
+.env
+.env.*
+
+.migration-local/
+stage-catalog.mjs
+build.mjs
+
+.cloudflare/
+dist/

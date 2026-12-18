@@ -1,0 +1,16 @@
+{
+  "name": "markaz-attaallum",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "npm run check && node build.mjs",
+    "lint": "npm run check",
+    "check": "node --check server.js && node --check supabase-client.js && node --check config.js && node --check taalo-config.js && node --check quiz.js && node --check app.js && node --check motion.js && node --check taalo.js && node --check pwa.js && node --check sw.js",
+    "deploy:cloudflare": "npm run build && npx --yes cf@1.2.0 deploy dist"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0"
+  }
+}
